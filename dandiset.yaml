@@ -28,8 +28,8 @@ assetsSummary:
     schemaKey: MeasurementTechniqueType
   - name: one-photon microscopy technique
     schemaKey: MeasurementTechniqueType
-  numberOfBytes: 837271861618
-  numberOfFiles: 223
+  numberOfBytes: 842106222953
+  numberOfFiles: 244
   numberOfSamples: 1
   numberOfSubjects: 16
   schemaKey: AssetsSummary
@@ -38,10 +38,10 @@ assetsSummary:
     name: Mus musculus - House mouse
     schemaKey: SpeciesType
   variableMeasured:
+  - ImagingPlane
   - ProcessingModule
   - OpticalChannel
   - PlaneSegmentation
-  - ImagingPlane
   - OnePhotonSeries
 citation: Vu, Mai-Anh T.; Brown, Eleanor H.; Wen, Michelle J.; Noggle, Christian A.;
   Zhang, Zicheng; Monk, Kevin J.; Bouabid, Safa; Mroz, Lydia; Graham, Benjamin M.;

@@ -28,7 +28,7 @@ assetsSummary:
     schemaKey: MeasurementTechniqueType
   - name: one-photon microscopy technique
     schemaKey: MeasurementTechniqueType
-  numberOfBytes: 817185323509
+  numberOfBytes: 817007944246
   numberOfFiles: 180
   numberOfSamples: 1
   numberOfSubjects: 16
